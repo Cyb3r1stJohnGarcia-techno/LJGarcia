@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rider Landing Page</title>
+<style>
+    /* Base styles */
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #000000; /* pure black background */
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; /* vertically center content */
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    /* Content container */
+    .content-container {
+        position: relative;
+        z-index: 1;
+        padding: 20px 30px;
+        text-align: center;
+        width: 100%;
+        max-width: 600px;
+        margin-top: 10px; /* close to image */
+    }
+
+    /* Rider icon */
+    .center-image {
+        display: block;
+        margin: 0 auto 10px auto; /* small gap below image */
+        width: 220px; /* desktop size */
+        height: auto;
+        animation: float 1.2s ease-in-out infinite; /* gentle floating effect */
+    }
+
+    /* Floating animation */
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+
+    /* Tablet view */
+    @media (max-width: 768px) {
+        .center-image {
+            width: 240px; /* slightly bigger on tablets */
+        }
+    }
+
+    /* Mobile view */
+    @media (max-width: 480px) {
+        .center-image {
+            width: 280px; /* larger and visible on mobile */
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 1.9rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+        }
+
+        .continue-btn {
+            padding: 14px 22px;
+            font-size: 1.05rem;
+        }
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1.125rem;
+        color: #f0f0f0;
+        margin-bottom: 40px;
+        line-height: 1.5;
+    }
+
+    /* Continue button */
+    .continue-btn {
+        display: inline-block;
+        min-width: 180px;
+        max-width: 300px;
+        padding: 15px 25px;
+        background-color: #F9CC11;
+        color: #030303;
+        text-decoration: none;
+        text-align: center;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .continue-btn:hover {
+        background-color: #e0b410;
+        box-shadow: 0 0 15px rgba(249, 204, 17, 0.7);
+    }
+
+    .continue-btn span {
+        margin-left: 8px;
+        transition: transform 0.2s ease;
+        display: inline-block;
+    }
+
+    .continue-btn:hover span {
+        transform: translateX(5px);
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Rider icon (transparent PNG) -->
+<img src="delivery.png" alt="Delivery Rider" class="center-image">
+
+<!-- Content below the icon -->
+<div class="content-container">
+    <h1>Track Your Rider in Real Time</h1>
+    <p>See your rider's live location instantly.</p>
+    
+    <a href="RiderPage.html" class="continue-btn">
+        Continue <span>&rarr;</span>
+    </a>
+</div>
+
+</body>
+</html>
